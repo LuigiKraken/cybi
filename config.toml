@@ -1,0 +1,30 @@
+[game]
+grid_width = 80
+grid_height = 40
+target_fps = 10
+initial_time_units = 100
+time_unit_gain = 10
+
+[generative_rules]
+name = "Conway"
+birth = [3]
+survival = [2, 3]
+
+[active_rules]
+name = "Conway"
+birth = [3]
+survival = [2, 3]
+
+[players]
+player1_start = [10, 10]
+player2_start = [60, 25]
+
+# 2x2 block pattern spawns temporary enemies (5 cycle lifespan)
+[[spawn_patterns]]
+name = "2x2_block"
+spawn_entity = "enemy"
+entity_lifespan = 5
+pattern = [
+    [true, true],
+    [true, true]
+]

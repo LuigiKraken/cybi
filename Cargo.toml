@@ -1,0 +1,13 @@
+[package]
+name = "cybi"
+version = "0.1.0"
+edition = "2021"
+authors = ["Your Name <your.email@example.com>"]
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+crossterm = "0.27"      # Terminal manipulation and input
+serde = { version = "1.0", features = ["derive"] }
+toml = "0.8"            # Config file parsing
+rand = "0.8"            # Random number generation
